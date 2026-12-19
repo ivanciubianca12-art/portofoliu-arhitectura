@@ -1,33 +1,109 @@
+/* CSS extern: stilizarea generala a paginii */
 body {
     margin: 0;
-    background-color: white;
-    color: black;
+    background-color: #ffffff;
+    color: #292929;
     font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.navbar {
+    z-index: 1020;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
 }
 
 .navbar-brand {
     font-weight: bold;
+    letter-spacing: 0.04em;
+}
+
+.nav-link {
+    padding-left: 0.85rem !important;
+    padding-right: 0.85rem !important;
 }
 
 .nav-link:hover {
-    color: #555;
+    color: #555555;
 }
 
-section {
-    padding-top: 20px;
-    padding-bottom: 20px;
+main section {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
 }
 
-section h2 {
-    margin-bottom: 15px;
+main section h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+main section .container > p {
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 1rem;
+    line-height: 1.85;
+    text-align: center;
+}
+
+#proiecte .row {
+    margin-top: 1.75rem;
+}
+
+.imagine-proiect {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 0.25rem;
 }
 
 .card {
+    height: 100%;
     margin-bottom: 10px;
+    border: 0;
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
 }
 
 .card img {
     width: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-body .badge {
+    margin-top: auto;
+}
+
+.card-body .card-text {
+    line-height: 1.65;
+}
+
+.contact-details {
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.contact-details > div {
+    padding: 1.5rem;
+    border-radius: 0.25rem;
+}
+
+.contact-details h3 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.contact-details p {
+    margin-bottom: 0.65rem;
+    overflow-wrap: anywhere;
 }
 
 footer {
@@ -35,21 +111,33 @@ footer {
 }
 
 footer a {
-    color: black;
+    color: #292929;
+    text-decoration: none;
 }
 
 footer a:hover {
-    color: #555;
+    color: #555555;
+    text-decoration: underline;
 }
 
 .social-links {
     display: flex;
     gap: 15px;
+    font-size: 1.2rem;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 767.98px) {
+    main section {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+
     .social-links {
         margin-top: 10px;
         margin-bottom: 10px;
+    }
+
+    .contact-details > div {
+        padding: 1rem;
     }
 }
