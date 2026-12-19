@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: #555;
+}
+
+section {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+.card {
+    margin-bottom: 10px;
+}
+
+.card img {
+    width: 100%;
+}
+
+footer {
+    background-color: #eeeeee;
+}
+
+footer a {
+    color: black;
+}
+
+footer a:hover {
+    color: #555;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+@media (max-width: 767px) {
+    .social-links {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}

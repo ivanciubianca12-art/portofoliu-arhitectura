@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Portofoliu de arhitectură">
+    <meta name="keywords" content="arhitectură, portofoliu, proiecte, interior, exterior">
+    <meta name="description" content="Portofoliu de arhitectură.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portofoliu de arhitectură</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CSS intern: dimensiunile imaginilor sunt stabilite în CSS. */
+        #caruselArhitectura .carousel-item img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .imagine-proiect {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 767.98px) {
+            #caruselArhitectura .carousel-item img {
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Portofoliu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniulPrincipal" aria-controls="meniulPrincipal" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meniulPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#despre">Despre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proiecte">Proiecte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicii">Servicii</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="acasa">
+        <div id="caruselArhitectura" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#caruselArhitectura" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#caruselArhitectura" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#caruselArhitectura" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#caruselArhitectura" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#caruselArhitectura" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imagini/single-family-home.jpg" class="d-block w-100" alt="Locuință individuală cu două niveluri">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Portofoliu de arhitectură</h1>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/exterior-3558996.jpg" class="d-block w-100" alt="Exteriorul unei locuințe moderne">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/architecture-.jpg" class="d-block w-100" alt="Living cu zonă de dining și ferestre mari">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/inner-space.jpg" class="d-block w-100" alt="Interior cu living și zonă de dining">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/interior-kitchen.jpg" class="d-block w-100" alt="Bucătărie luminoasă cu insulă">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselArhitectura" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselArhitectura" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Următor</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="despre" class="py-5">
+            <div class="container">
+                <h2>Despre</h2>
+                <p>Portofoliu de arhitectură.</p>
+            </div>
+        </section>
+
+        <section id="proiecte" class="py-5 bg-light">
+            <div class="container">
+                <h2>Proiecte</h2>
+                <p>Imagini din portofoliul de arhitectură.</p>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/hallway.jpg" class="imagine-proiect" alt="Hol interior cu scară și lumină naturală">
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/interior-living.jpg" class="imagine-proiect" alt="Living cu canapea și ferestre">
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/kitchen.jpg" class="imagine-proiect" alt="Bucătărie cu mobilier deschis la culoare">
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/bath-1818944.jpg" class="imagine-proiect" alt="Baie cu finisaje neutre și fereastră mare">
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/bathroom-1826126_1280.jpg" class="imagine-proiect" alt="Baie modernă cu finisaje din piatră">
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <img src="imagini/living-room-couch-interior-room-584399.jpeg" class="imagine-proiect" alt="Living cu canapea și mobilier">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicii" class="py-5">
+            <div class="container">
+                <h2>Servicii</h2>
+                <p>Tipul serviciului, prețul pe unitate și disponibilitatea.</p>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100">
+                            <img src="imagini/exterior-3558996.jpg" class="card-img-top imagine-proiect" alt="Exteriorul unei locuințe">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="bi bi-building" aria-hidden="true"></i> Proiectare arhitecturală</h3>
+                                <p class="card-text">Preț: — / unitate</p>
+                                <span class="badge text-bg-success">Disponibil</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100">
+                            <img src="imagini/single-family-home.jpg" class="card-img-top imagine-proiect" alt="Locuință individuală">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="bi bi-house" aria-hidden="true"></i> Proiectare rezidențială</h3>
+                                <p class="card-text">Preț: — / unitate</p>
+                                <span class="badge text-bg-warning">Ofertă specială</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100">
+                            <img src="imagini/interior-living.jpg" class="card-img-top imagine-proiect" alt="Living amenajat">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="bi bi-lamp" aria-hidden="true"></i> Amenajare interioară</h3>
+                                <p class="card-text">Preț: — / unitate</p>
+                                <span class="badge text-bg-success">Disponibil</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100">
+                            <img src="imagini/interior-kitchen.jpg" class="card-img-top imagine-proiect" alt="Bucătărie amenajată">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="bi bi-brush" aria-hidden="true"></i> Design interior</h3>
+                                <p class="card-text">Preț: — / unitate</p>
+                                <span class="badge text-bg-warning">Ofertă specială</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5 bg-light">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>Date de contact.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-3">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-0">Portofoliu de arhitectură</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+            </div>
+            <a href="#acasa">Înapoi sus</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
